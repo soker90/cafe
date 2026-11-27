@@ -1,5 +1,30 @@
 [
   {
+    "name": "Quiero Coffee Kenya Gatomboya AA",
+    "origin": "Kenia",
+    "region": "Nyeri",
+    "roaster": "Quiero Coffee",
+    "price": 16,
+    "rating": 4,
+    "purchaseDate": "2026-11-19",
+    "process": "Lavado",
+    "variety": "SL28, SL34, Ruiru 11, Batian",
+    "altitude": 1770,
+    "flavorNotes": [
+      "Miel",
+      "Caramelo",
+      "Chocolate"
+    ],
+    "packageImage": "https://github.com/user-attachments/assets/f5d5735d-aa15-416f-b346-e95697b9812d",
+    "notes": "Intenso, buen cuerpo y acidez alta",
+    "issueNumber": 57,
+    "issueTitle": "[CAFÉ] Quiero Coffee Kenia",
+    "createdAt": "2026-11-27T12:14:51Z",
+    "updatedAt": "2026-11-27T12:14:51Z",
+    "state": "open",
+    "current": true
+  },
+  {
     "name": "Quiero Coffee Kenia",
     "origin": "Kenia",
     "region": "Nyeri",
